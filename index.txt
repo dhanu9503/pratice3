@@ -1,0 +1,2 @@
+my frist git repo
+this a git session
